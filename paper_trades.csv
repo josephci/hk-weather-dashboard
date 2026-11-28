@@ -850,3 +850,4 @@ openedAt,date,city,bucket,side,signal,marketPrice,fillPrice,stake,realizedMax,re
 2026-11-28T16:16:32.445Z,2026-11-28,london,11°C,NO,MODEL_NO,32,34,10,,,
 2026-11-28T16:16:34.270Z,2026-11-29,shenzhen,23°C,YES,MODEL_YES,3,5,10,,,
 2026-11-28T16:16:34.270Z,2026-11-29,shenzhen,25°C,NO,MODEL_NO,44,46,10,,,
+2026-11-28T22:08:59.359Z,2026-11-29,shenzhen,24°C,YES,MODEL_YES,20,22,10,,,

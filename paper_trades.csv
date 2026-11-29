@@ -862,3 +862,4 @@ openedAt,date,city,bucket,side,signal,marketPrice,fillPrice,stake,realizedMax,re
 2026-11-29T16:22:52.106Z,2026-11-30,shenzhen,24°C,YES,MODEL_YES,17,19,10,,,
 2026-11-29T16:22:52.106Z,2026-11-30,shenzhen,25°C,NO,MODEL_NO,45,47,10,,,
 2026-11-29T16:22:52.106Z,2026-11-30,shenzhen,26°C,NO,MODEL_NO,76,78,10,,,
+2026-11-29T22:09:38.959Z,2026-11-30,hong-kong,22°C,YES,MODEL_YES,3,5,10,,,

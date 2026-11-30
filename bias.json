@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T22:11:55.779Z",
+  "generatedAt": "2026-11-30T23:16:25.508Z",
   "sampleDays": 146,
   "note": "bias = mean(實測 - 模型預測)，正數代表模型低估。由daily_log.js自動產生。max=香港(HKO總部);cities=遠程城市(結算口徑=機場METAR整數)。",
   "max": {
@@ -58,14 +58,14 @@
       "sigmaWeight": 0.17
     },
     "paris": {
-      "sampleDays": 132,
+      "sampleDays": 133,
       "max": {
-        "gfs_seamless": -0.22,
+        "gfs_seamless": -0.23,
         "ecmwf_ifs025": 0.9,
         "icon_seamless": 0.43,
         "ukmo_seamless": 0.44,
         "gem_seamless": 0.48,
-        "jma_seamless": 1.59
+        "jma_seamless": 1.58
       },
       "sigmaScale": 1.18,
       "sigmaAbs": 0.96,

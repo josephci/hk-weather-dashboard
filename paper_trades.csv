@@ -1024,3 +1024,4 @@ openedAt,date,city,bucket,side,signal,marketPrice,fillPrice,stake,realizedMax,re
 2026-12-15T03:51:06.719Z,2026-12-15,paris,13°C,NO,MODEL_NO,58,60,10,,,
 2026-12-15T03:51:07.034Z,2026-12-15,shenzhen,21°C,YES,MODEL_YES,30,32,10,,,
 2026-12-15T03:51:07.034Z,2026-12-15,shenzhen,22°C,NO,MODEL_NO,57,59,10,,,
+2026-12-15T12:00:47.650Z,2026-12-15,london,15°C,NO,MODEL_NO,7,9,10,,,

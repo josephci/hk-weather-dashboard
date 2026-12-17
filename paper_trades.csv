@@ -1040,3 +1040,4 @@ openedAt,date,city,bucket,side,signal,marketPrice,fillPrice,stake,realizedMax,re
 2026-12-16T18:07:32.969Z,2026-12-17,beijing,4°C,NO,MODEL_NO,67,69,10,,,
 2026-12-16T18:07:37.103Z,2026-12-17,shenzhen,17°C,NO,MODEL_NO,72,74,10,,,
 2026-12-16T18:07:37.104Z,2026-12-17,shenzhen,19°C,YES,MODEL_YES,18,20,10,,,
+2026-12-17T14:28:49.166Z,2026-12-17,london,11°C,NO,MODEL_NO,4,6,10,,,

@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-16T20:59:57.440Z",
-  "sampleDays": 176,
+  "generatedAt": "2026-12-17T15:41:15.610Z",
+  "sampleDays": 177,
   "note": "bias = mean(實測 - 模型預測)，正數代表模型低估。由daily_log.js自動產生。max=香港(HKO總部);cities=遠程城市(結算口徑=機場METAR整數)。",
   "max": {
     "gfs_seamless": 1.23,
-    "ecmwf_ifs025": 0.73,
+    "ecmwf_ifs025": 0.72,
     "icon_seamless": 1.07,
-    "ukmo_seamless": 0.3,
+    "ukmo_seamless": 0.31,
     "gem_seamless": 0.97,
-    "jma_seamless": 0.84
+    "jma_seamless": 0.87
   },
-  "sigmaScale": 2.48,
-  "sigmaAbs": 1.32,
+  "sigmaScale": 2.47,
+  "sigmaAbs": 1.31,
   "sigmaWeight": 0,
   "min": {},
   "cities": {
@@ -44,25 +44,25 @@
       "sigmaWeight": 0.03
     },
     "london": {
-      "sampleDays": 148,
+      "sampleDays": 149,
       "max": {
         "gfs_seamless": -0.05,
         "ecmwf_ifs025": 0.64,
         "icon_seamless": 0.32,
         "ukmo_seamless": 0.27,
         "gem_seamless": 0.35,
-        "jma_seamless": 1.22
+        "jma_seamless": 1.21
       },
       "sigmaScale": 1.5,
-      "sigmaAbs": 0.83,
+      "sigmaAbs": 0.82,
       "sigmaWeight": 0.16
     },
     "paris": {
-      "sampleDays": 147,
+      "sampleDays": 148,
       "max": {
         "gfs_seamless": -0.23,
         "ecmwf_ifs025": 0.87,
-        "icon_seamless": 0.41,
+        "icon_seamless": 0.42,
         "ukmo_seamless": 0.41,
         "gem_seamless": 0.47,
         "jma_seamless": 1.5

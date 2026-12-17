@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:41:15.610Z",
+  "generatedAt": "2026-12-17T16:25:49.680Z",
   "sampleDays": 177,
   "note": "bias = mean(實測 - 模型預測)，正數代表模型低估。由daily_log.js自動產生。max=香港(HKO總部);cities=遠程城市(結算口徑=機場METAR整數)。",
   "max": {
@@ -16,24 +16,24 @@
   "min": {},
   "cities": {
     "shanghai": {
-      "sampleDays": 142,
+      "sampleDays": 143,
       "max": {
         "gfs_seamless": 1.2,
-        "ecmwf_ifs025": 0.8,
-        "icon_seamless": 1.19,
-        "ukmo_seamless": 0.99,
-        "gem_seamless": 0.8,
-        "jma_seamless": 1.75
+        "ecmwf_ifs025": 0.81,
+        "icon_seamless": 1.2,
+        "ukmo_seamless": 1.01,
+        "gem_seamless": 0.81,
+        "jma_seamless": 1.74
       },
       "sigmaScale": 1.37,
-      "sigmaAbs": 0.89,
+      "sigmaAbs": 0.88,
       "sigmaWeight": 0.27
     },
     "beijing": {
-      "sampleDays": 141,
+      "sampleDays": 142,
       "max": {
-        "gfs_seamless": 0.11,
-        "ecmwf_ifs025": 1.24,
+        "gfs_seamless": 0.12,
+        "ecmwf_ifs025": 1.25,
         "icon_seamless": 1.25,
         "ukmo_seamless": 1.01,
         "gem_seamless": 0.23,
@@ -72,13 +72,13 @@
       "sigmaWeight": 0.36
     },
     "shenzhen": {
-      "sampleDays": 128,
+      "sampleDays": 129,
       "max": {
-        "gfs_seamless": -1.31,
-        "ecmwf_ifs025": 0.14,
+        "gfs_seamless": -1.34,
+        "ecmwf_ifs025": 0.13,
         "icon_seamless": 0.53,
-        "ukmo_seamless": -0.17,
-        "gem_seamless": -0.36,
+        "ukmo_seamless": -0.19,
+        "gem_seamless": -0.37,
         "jma_seamless": 1.05
       },
       "sigmaScale": 1.26,

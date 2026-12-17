@@ -1,16 +1,11 @@
 {
-  "date": "2026-12-17",
-  "prevCurrent": 20.9,
-  "prevMax": 21.3,
-  "alertedFloors": [
-    21
-  ],
+  "date": "2026-12-18",
+  "prevCurrent": 20.3,
+  "prevMax": 20.7,
+  "alertedFloors": [],
   "approachAlerted": null,
   "pulledBackAlerted": false,
   "lastWarnCodes": "",
-  "edgeAlerted": {
-    "21°C": -23,
-    "22°C": 11
-  },
+  "edgeAlerted": {},
   "fastAlerted": []
 }

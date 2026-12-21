@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:14:52.231Z",
+  "generatedAt": "2026-12-21T18:45:15.046Z",
   "sampleDays": 180,
   "note": "bias = mean(實測 - 模型預測)，正數代表模型低估。由daily_log.js自動產生。max=香港(HKO總部);cities=遠程城市(結算口徑=機場METAR整數)。",
   "max": {
@@ -16,12 +16,12 @@
   "min": {},
   "cities": {
     "shanghai": {
-      "sampleDays": 146,
+      "sampleDays": 147,
       "max": {
         "gfs_seamless": 1.18,
         "ecmwf_ifs025": 0.81,
         "icon_seamless": 1.18,
-        "ukmo_seamless": 1.01,
+        "ukmo_seamless": 1.02,
         "gem_seamless": 0.78,
         "jma_seamless": 1.69
       },
@@ -30,13 +30,13 @@
       "sigmaWeight": 0.27
     },
     "beijing": {
-      "sampleDays": 145,
+      "sampleDays": 146,
       "max": {
-        "gfs_seamless": 0.17,
-        "ecmwf_ifs025": 1.26,
-        "icon_seamless": 1.24,
+        "gfs_seamless": 0.2,
+        "ecmwf_ifs025": 1.27,
+        "icon_seamless": 1.25,
         "ukmo_seamless": 1,
-        "gem_seamless": 0.26,
+        "gem_seamless": 0.27,
         "jma_seamless": 0.31
       },
       "sigmaScale": 1.48,
@@ -44,42 +44,42 @@
       "sigmaWeight": 0.03
     },
     "london": {
-      "sampleDays": 152,
+      "sampleDays": 153,
       "max": {
-        "gfs_seamless": -0.04,
-        "ecmwf_ifs025": 0.63,
-        "icon_seamless": 0.31,
-        "ukmo_seamless": 0.28,
+        "gfs_seamless": -0.05,
+        "ecmwf_ifs025": 0.64,
+        "icon_seamless": 0.3,
+        "ukmo_seamless": 0.27,
         "gem_seamless": 0.36,
-        "jma_seamless": 1.2
+        "jma_seamless": 1.19
       },
       "sigmaScale": 1.51,
       "sigmaAbs": 0.82,
       "sigmaWeight": 0.17
     },
     "paris": {
-      "sampleDays": 151,
+      "sampleDays": 152,
       "max": {
         "gfs_seamless": -0.21,
         "ecmwf_ifs025": 0.87,
         "icon_seamless": 0.41,
-        "ukmo_seamless": 0.42,
+        "ukmo_seamless": 0.41,
         "gem_seamless": 0.48,
-        "jma_seamless": 1.5
+        "jma_seamless": 1.49
       },
       "sigmaScale": 1.18,
       "sigmaAbs": 0.95,
       "sigmaWeight": 0.37
     },
     "shenzhen": {
-      "sampleDays": 132,
+      "sampleDays": 133,
       "max": {
-        "gfs_seamless": -1.35,
+        "gfs_seamless": -1.36,
         "ecmwf_ifs025": 0.12,
         "icon_seamless": 0.53,
         "ukmo_seamless": -0.18,
-        "gem_seamless": -0.38,
-        "jma_seamless": 1.05
+        "gem_seamless": -0.39,
+        "jma_seamless": 1.04
       },
       "sigmaScale": 1.25,
       "sigmaAbs": 0.91,

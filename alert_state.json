@@ -1,13 +1,14 @@
 {
   "date": "2026-12-28",
-  "prevCurrent": 16.8,
-  "prevMax": 16.8,
+  "prevCurrent": 14.9,
+  "prevMax": 17,
   "alertedFloors": [
     13,
-    16
+    16,
+    17
   ],
   "approachAlerted": 17,
-  "pulledBackAlerted": false,
+  "pulledBackAlerted": true,
   "lastWarnCodes": "",
   "edgeAlerted": {},
   "fastAlerted": [

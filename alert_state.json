@@ -1,9 +1,9 @@
 {
   "date": "2027-01-01",
-  "prevCurrent": 16.9,
+  "prevCurrent": 17,
   "prevMax": 20.9,
   "alertedFloors": [],
-  "approachAlerted": null,
+  "approachAlerted": 21,
   "pulledBackAlerted": false,
   "lastWarnCodes": "",
   "edgeAlerted": {},
